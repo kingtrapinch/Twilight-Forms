@@ -4,8 +4,8 @@
   "variations": [
     {
       "aspects": ["twilight"],
-      "poser": "cobblemon:sawsbuck",
-      "model": "cobblemon:sawsbuck_autumn.geo",
+      "poser": "cobblemon:sawsbuck_autumn",
+      "model": "cobblemon:sawsbuck_twilight.geo",
       "texture": "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_twilight.png",
       "layers": []
     },
@@ -14,7 +14,8 @@
         "twilight",
         "shiny"
       ],
-      "model": "cobblemon:sawsbuck_autumn.geo",
+      "poser": "cobblemon:sawsbuck_autumn",
+      "model": "cobblemon:sawsbuck_twilight.geo",
       "texture": "cobblemon:textures/pokemon/0586_sawsbuck/sawsbuck_twilight_shiny.png"
     }
   ]
