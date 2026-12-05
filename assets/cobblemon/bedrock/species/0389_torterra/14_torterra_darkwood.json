@@ -3,16 +3,32 @@
   "order": 14,
   "variations": [
     {
-      "aspects": ["tree-darkwood"],
+      "aspects": [
+        "tree-darkwood"
+      ],
       "model": "cobblemon:torterra_darkwood.geo",
       "texture": "cobblemon:textures/pokemon/0389_torterra/torterra_darkwood.png",
       "layers": []
     },
     {
       "aspects": [
-        "shiny", "tree-darkwood"
+        "shiny",
+        "tree-darkwood"
       ],
       "texture": "cobblemon:textures/pokemon/0389_torterra/torterra_darkwood_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "tree-darkwood"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0389_torterra/torterra_darkwood_alpha.png"
+        }
+      ]
     }
   ]
 }

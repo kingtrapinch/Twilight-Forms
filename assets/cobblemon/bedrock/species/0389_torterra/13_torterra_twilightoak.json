@@ -3,16 +3,32 @@
   "order": 13,
   "variations": [
     {
-      "aspects": ["tree-twilightoak"],
+      "aspects": [
+        "tree-twilightoak"
+      ],
       "model": "cobblemon:torterra_twilightoak.geo",
       "texture": "cobblemon:textures/pokemon/0389_torterra/torterra_twilightoak.png",
       "layers": []
     },
     {
       "aspects": [
-        "shiny", "tree-twilightoak"
+        "shiny",
+        "tree-twilightoak"
       ],
       "texture": "cobblemon:textures/pokemon/0389_torterra/torterra_twilightoak_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "tree-twilightoak"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0389_torterra/torterra_twilightoak_alpha.png"
+        }
+      ]
     }
   ]
 }

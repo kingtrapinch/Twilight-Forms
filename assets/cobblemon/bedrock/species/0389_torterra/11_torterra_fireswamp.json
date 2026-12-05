@@ -17,6 +17,19 @@
         "shiny"
       ],
       "texture": "cobblemon:textures/pokemon/0389_torterra/torterra_fireswamp_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "tree-fireswamp"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0389_torterra/torterra_fireswamp_alpha.png"
+        }
+      ]
     }
   ]
 }
