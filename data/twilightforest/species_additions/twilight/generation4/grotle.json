@@ -1,100 +1,138 @@
 {
   "target": "cobblemon:grotle",
   "implemented": true,
-  "name": "Grotle",
-  "evolutions": [
-    {
-      "id": "grotle_torterra_twilightoak",
-      "variant": "level_up",
-      "result": "torterra tree=twilightoak",
-      "consumeHeldItem": true,
-      "permanent": true,
-      "learnableMoves": [],
-      "requirements": [
+      "evolutions": [
         {
-          "variant": "level",
-          "minLevel": 32
+            "consumeHeldItem": true,
+            "drops": {
+                "amount": 1,
+                "entries": [
+                    {
+                        "item": "minecraft:turtle_scute",
+                        "percentage": 100.0,
+                        "requirements": [],
+                        "type": "evolution"
+                    }
+                ]
+            },
+            "id": "grotle_torterra_twilight_canopy",
+            "learnableMoves": [
+                "earthquake"
+            ],
+            "permanent": true,
+            "requirements": [
+                {
+                    "minLevel": 32,
+                    "variant": "level"
+                },
+                {
+                    "itemCondition": "twilightforest:canopy_sapling",
+                    "variant": "held_item"
+                }
+            ],
+            "result": "torterra tree=canopy",
+            "variant": "level_up"
         },
         {
-          "variant": "held_item",
-          "itemCondition": "twilightforest:twilight_oak_sapling"
+            "consumeHeldItem": true,
+            "drops": {
+                "amount": 1,
+                "entries": [
+                    {
+                        "item": "minecraft:turtle_scute",
+                        "percentage": 100.0,
+                        "requirements": [],
+                        "type": "evolution"
+                    }
+                ]
+            },
+            "id": "grotle_torterra_twilightoak",
+            "learnableMoves": [
+                "earthquake"
+            ],
+            "permanent": true,
+            "requirements": [
+                {
+                    "minLevel": 32,
+                    "variant": "level"
+                },
+                {
+                  "biomeAnticondition": "twilightforest:fire_swamp",
+                  "variant": "biome"
+                },
+                {
+                    "itemCondition": "twilightforest:twilight_oak_sapling",
+                    "variant": "held_item"
+                }
+            ],
+            "result": "torterra tree=twilightoak",
+            "variant": "level_up"
         },
         {
-          "variant": "biome",
-          "biomeAnticondition": "twilightforest:fire_swamp"
+            "consumeHeldItem": true,
+            "drops": {
+                "amount": 1,
+                "entries": [
+                    {
+                        "item": "minecraft:turtle_scute",
+                        "percentage": 100.0,
+                        "requirements": [],
+                        "type": "evolution"
+                    }
+                ]
+            },
+            "id": "grotle_torterra_twilight_fireswamp",
+            "learnableMoves": [
+                "earthquake"
+            ],
+            "permanent": true,
+            "requirements": [
+                {
+                    "minLevel": 32,
+                    "variant": "level"
+                },
+                {
+                    "biomeCondition": "twilightforest:fire_swamp",
+                    "variant": "biome"
+                },
+                {
+                    "itemCondition": "twilightforest:twilight_oak_sapling",
+                    "variant": "held_item"
+                }
+            ],
+            "result": "torterra tree=fireswamp",
+            "variant": "level_up"
+        },
+        {
+            "consumeHeldItem": true,
+            "drops": {
+                "amount": 1,
+                "entries": [
+                    {
+                        "item": "minecraft:turtle_scute",
+                        "percentage": 100.0,
+                        "requirements": [],
+                        "type": "evolution"
+                    }
+                ]
+            },
+            "id": "grotle_torterra_twilight_darkwood",
+            "learnableMoves": [
+                "earthquake"
+            ],
+            "permanent": true,
+            "requirements": [
+                {
+                  "variant": "level",
+                  "minLevel": 32
+                },
+                {
+                    "itemCondition": "twilightforest:darkwood_sapling",
+                    "variant": "held_item"
+                }
+            ],
+            "result": "torterra tree=darkwood",
+            "variant": "level_up"
         }
-      ]
-    },
-    {
-      "id": "grotle_torterra_twilight_canopy",
-      "variant": "level_up",
-      "result": "torterra tree=canopy",
-      "consumeHeldItem": true,
-      "permanent": true,
-      "learnableMoves": [],
-      "requirements": [
-        {
-          "variant": "level",
-          "minLevel": 32
-        },
-        {
-          "variant": "held_item",
-          "itemCondition": "twilightforest:canopy_sapling"
-        }
-      ]
-    },
-    {
-      "id": "grotle_torterra_twilight_fireswamp",
-      "variant": "level_up",
-      "result": "torterra tree=fireswamp",
-      "consumeHeldItem": true,
-      "permanent": true,
-      "learnableMoves": [],
-      "requirements": [
-        {
-          "variant": "level",
-          "minLevel": 32
-        },
-        {
-          "variant": "held_item",
-          "itemCondition": "twilightforest:twilight_oak_sapling"
-        },
-        {
-          "variant": "biome",
-          "biomeCondition": "twilightforest:fire_swamp"
-        }
-      ]
-    },
-    {
-      "id": "grotle_torterra_twilight_darkwood",
-      "variant": "level_up",
-      "result": "torterra tree=darkwood",
-      "consumeHeldItem": true,
-      "permanent": true,
-      "learnableMoves": [],
-      "requirements": [
-        {
-          "variant": "level",
-          "minLevel": 32
-        },
-        {
-          "variant": "held_item",
-          "itemCondition": "twilightforest:darkwood_sapling"
-        }
-      ]
-    },
-    {
-      "id": "grotle_torterra",
-      "variant": "level_up",
-      "result": "torterra",
-      "consumeHeldItem": false,
-      "learnableMoves": [],
-      "requirements": [
-        {
-          "variant": "level",
-          "minLevel": 32
-        }
-      ]
-    }
-  ]
+    ]
 }
