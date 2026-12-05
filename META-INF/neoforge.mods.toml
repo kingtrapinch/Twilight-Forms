@@ -13,35 +13,35 @@ A Minecraft Cobblemon mod that adds 50+ custom Twilight Forest forms and over 25
 '''
 logoFile = "pack.png"
 
-[[dependencies.twilight_forms]]
+[[dependencies.twilightforms]]
 modId = "neoforge"
 type = "required"
 versionRange = "[21.1.214,)"
 ordering = "NONE"
 side = "BOTH"
 
-[[dependencies.twilight_forms]]
+[[dependencies.twilightforms]]
 modId = "minecraft"
 type = "required"
 versionRange = "[1.21.1,)"
 ordering = "NONE"
 side = "BOTH"
 
-[[dependencies.twilight_forms]]
+[[dependencies.twilightforms]]
 modId = "cobblemon"
 type = "required"
 versionRange = "[1.8, )"
 ordering = "AFTER"
 side = "BOTH"
 
-[[dependencies.twilight_forms]]
+[[dependencies.twilightforms]]
 modId = "twilightforest"
 type = "required"
 versionRange = "[4.6.2780,)"
 ordering = "AFTER"
 side = "BOTH"
 
-[[dependencies.twilight_forms]]
+[[dependencies.twilightforms]]
 modId = "shadowedhearts"
 type = "optional"
 versionRange = "[1.0-SNAPSHOT-NeoForge, )"
