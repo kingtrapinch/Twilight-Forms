@@ -133,16 +133,11 @@
         {
           "id": "thievul_twilight_to_normal",
           "variant": "item_interact",
-          "result": "thievul twilight=false powdered=true",
+          "result": "thievul twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "baseScale": 0.7,
@@ -170,7 +165,7 @@
     {
       "id": "thievul_to_twilight",
       "variant": "item_interact",
-      "result": "thievul twilight=true powdered=true",
+      "result": "thievul twilight=true",
       "consumeHeldItem": false,
       "learnableMoves": [],
       "requirements": [],

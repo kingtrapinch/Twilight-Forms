@@ -168,16 +168,11 @@
         {
           "id": "scolipede_twilight_to_normal",
           "variant": "item_interact",
-          "result": "scolipede twilight=false powdered=true",
+          "result": "scolipede twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "baseScale": 1.0,
@@ -205,7 +200,7 @@
     {
       "id": "scolipede_to_twilight",
       "variant": "item_interact",
-      "result": "scolipede twilight=true powdered=true",
+      "result": "scolipede twilight=true",
       "consumeHeldItem": false,
       "learnableMoves": [],
       "requirements": [],

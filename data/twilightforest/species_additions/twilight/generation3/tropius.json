@@ -373,16 +373,11 @@
         {
           "id": "tropius_twilight_to_normal",
           "variant": "item_interact",
-          "result": "tropius twilight=false powdered=true",
+          "result": "tropius twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "baseScale": 1.6,
@@ -409,7 +404,7 @@
     {
       "id": "tropius_to_twilight",
       "variant": "item_interact",
-      "result": "tropius twilight=true powdered=true",
+      "result": "tropius twilight=true",
       "consumeHeldItem": false,
       "learnableMoves": [],
       "requirements": [],

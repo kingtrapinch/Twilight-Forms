@@ -157,16 +157,11 @@
         {
           "id": "hatenna_twilight_to_normal",
           "variant": "item_interact",
-          "result": "hatenna twilight=false powdered=true",
+          "result": "hatenna twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "behaviour": {
@@ -220,20 +215,15 @@
       }
     }
   ],
-    "evolutions": [
-        {
-          "id": "hatenna_to_twilight",
-          "variant": "item_interact",
-          "result": "hatenna twilight=true powdered=true",
-          "consumeHeldItem": false,
-          "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
-        }
-      ]
+"evolutions": [
+    {
+      "id": "hatenna_to_twilight",
+      "variant": "item_interact",
+      "result": "hatenna twilight=true",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
+    }
+  ]
 }

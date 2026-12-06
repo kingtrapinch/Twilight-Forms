@@ -408,16 +408,11 @@
         {
           "id": "hydreigon_twilight_to_normal",
           "variant": "item_interact",
-          "result": "hydreigon twilight=false powdered=true",
+          "result": "hydreigon twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "baseScale": 1.3,
@@ -445,7 +440,7 @@
     {
       "id": "hydreigon_to_twilight",
       "variant": "item_interact",
-      "result": "hydreigon twilight=true powdered=true",
+      "result": "hydreigon twilight=true",
       "consumeHeldItem": false,
       "learnableMoves": [],
       "requirements": [],

@@ -239,34 +239,24 @@
         {
           "id": "crobat_twilight_to_normal",
           "variant": "item_interact",
-          "result": "crobat twilight=false powdered=true",
+          "result": "crobat twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ]
     }
   ],
-  "evolutions": [
-        {
-          "id": "crobat_to_twilight",
-          "variant": "item_interact",
-          "result": "crobat twilight=true powdered=true",
-          "consumeHeldItem": false,
-          "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
-        }
-      ]
+"evolutions": [
+    {
+      "id": "crobat_to_twilight",
+      "variant": "item_interact",
+      "result": "crobat twilight=true",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
+    }
+  ]
 }

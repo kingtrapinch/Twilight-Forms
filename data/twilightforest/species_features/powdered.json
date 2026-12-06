@@ -1,6 +1,0 @@
-{
-  "keys": ["powdered"],
-  "type": "flag",
-  "isAspect": true,
-  "default": false
-}

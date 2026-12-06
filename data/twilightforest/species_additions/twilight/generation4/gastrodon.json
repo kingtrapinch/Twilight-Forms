@@ -331,33 +331,23 @@
         "evolutions": [        {
           "id": "gastrodon_twilight_to_normal",
           "variant": "item_interact",
-          "result": "gastrodon twilight=false powdered=true",
+          "result": "gastrodon twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }]
       }
   ],
-    "evolutions": [
-        {
-          "id": "gastrodon_to_twilight",
-          "variant": "item_interact",
-          "result": "gastrodon twilight=true powdered=true",
-          "consumeHeldItem": false,
-          "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
-        }
-      ]
+"evolutions": [
+    {
+      "id": "gastrodon_to_twilight",
+      "variant": "item_interact",
+      "result": "gastrodon twilight=true",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
+    }
+  ]
 }

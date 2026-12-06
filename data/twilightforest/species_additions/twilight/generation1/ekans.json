@@ -203,16 +203,11 @@
         {
           "id": "ekans_twilight_to_normal",
           "variant": "item_interact",
-          "result": "ekans twilight=false powdered=true",
+          "result": "ekans twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "baseScale": 0.8,
@@ -235,20 +230,15 @@
       "cannotDynamax": false
     }
   ],
-  "evolutions": [
-        {
-          "id": "ekans_to_twilight",
-          "variant": "item_interact",
-          "result": "ekans twilight=true powdered=true",
-          "consumeHeldItem": false,
-          "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
-        }
-      ]
+"evolutions": [
+    {
+      "id": "ekans_to_twilight",
+      "variant": "item_interact",
+      "result": "ekans twilight=true",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
+    }
+  ]
 }

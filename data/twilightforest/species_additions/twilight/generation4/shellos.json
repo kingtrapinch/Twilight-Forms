@@ -1,5 +1,8 @@
 {
   "target": "cobblemon:shellos",
+    "aspects": [
+    "west-sea"
+  ],
   "forms": [
     {
       "implemented": true,
@@ -211,25 +214,38 @@
         {
           "id": "shellos_twilight_to_normal",
           "variant": "item_interact",
-          "result": "shellos twilight=false powdered=true",
+          "result": "shellos twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
+          "requirements": [],
           "requiredContext": "twilightforest:transformation_powder"
         }
       ]
+    },
+    {
+      "name": "East",
+      "aspects": [
+        "east-sea"
+      ],
+      "evolutions": [
+    {
+      "id": "shellos_east_to_twilight",
+      "variant": "item_interact",
+      "result": "shellos twilight=true",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
     }
+  ]
+    }
+
   ],
   "evolutions": [
     {
-      "id": "shellos_to_twilight",
+      "id": "shellos_west_to_twilight",
       "variant": "item_interact",
-      "result": "shellos twilight=true powdered=true",
+      "result": "shellos twilight=true",
       "consumeHeldItem": false,
       "learnableMoves": [],
       "requirements": [],

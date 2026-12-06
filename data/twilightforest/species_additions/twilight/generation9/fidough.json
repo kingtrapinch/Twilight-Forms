@@ -142,16 +142,11 @@
         {
           "id": "fidough_twilight_to_normal",
           "variant": "item_interact",
-          "result": "fidough twilight=false powdered=true",
+          "result": "fidough twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "cannotDynamax": false,
@@ -160,20 +155,15 @@
       ]
     }
   ],
-  "evolutions": [
-        {
-          "id": "fidough_to_twilight",
-          "variant": "item_interact",
-          "result": "fidough twilight=true powdered=true",
-          "consumeHeldItem": false,
-          "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
-        }
-      ]
+"evolutions": [
+    {
+      "id": "fidough_to_twilight",
+      "variant": "item_interact",
+      "result": "fidough twilight=true",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
+    }
+  ]
 }

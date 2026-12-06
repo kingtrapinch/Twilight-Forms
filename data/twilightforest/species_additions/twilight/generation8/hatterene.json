@@ -177,16 +177,11 @@
         {
           "id": "hatterene_twilight_to_normal",
           "variant": "item_interact",
-          "result": "hatterene twilight=false powdered=true",
+          "result": "hatterene twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "riding": {
@@ -316,20 +311,15 @@
       }
     }
   ],
-    "evolutions": [
-        {
-          "id": "hatterene_to_twilight",
-          "variant": "item_interact",
-          "result": "hatterene twilight=true powdered=true",
-          "consumeHeldItem": false,
-          "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
-        }
-      ]
+"evolutions": [
+    {
+      "id": "hatterene_to_twilight",
+      "variant": "item_interact",
+      "result": "hatterene twilight=true",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
+    }
+  ]
 }

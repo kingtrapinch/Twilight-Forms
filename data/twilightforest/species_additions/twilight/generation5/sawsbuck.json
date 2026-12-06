@@ -143,16 +143,11 @@
         {
           "id": "sawsbuck_twilight_to_normal",
           "variant": "item_interact",
-          "result": "sawsbuck twilight=false powdered=true",
+          "result": "sawsbuck twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "baseScale": 1.05,
@@ -178,20 +173,15 @@
       "cannotDynamax": false
     }
   ],
-  "evolutions": [
-        {
-          "id": "sawsbuck_to_twilight",
-          "variant": "item_interact",
-          "result": "sawsbuck twilight=true powdered=true",
-          "consumeHeldItem": false,
-          "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
-        }
-      ]
+"evolutions": [
+    {
+      "id": "sawsbuck_to_twilight",
+      "variant": "item_interact",
+      "result": "sawsbuck twilight=true",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
+    }
+  ]
 }

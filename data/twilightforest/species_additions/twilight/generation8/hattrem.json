@@ -158,16 +158,11 @@
         {
           "id": "hattrem_twilight_to_normal",
           "variant": "item_interact",
-          "result": "hattrem twilight=false powdered=true",
+          "result": "hattrem twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "behaviour": {
@@ -212,7 +207,7 @@
       {
         "id": "hattrem_to_twilight",
         "variant": "item_interact",
-        "result": "hattrem twilight=true powdered=true",
+        "result": "hattrem twilight=true",
         "consumeHeldItem": false,
         "learnableMoves": [],
         "requirements": [],

@@ -197,16 +197,11 @@
         {
           "id": "aron_twilight_to_normal",
           "variant": "item_interact",
-          "result": "aron twilight=false powdered=true",
+          "result": "aron twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "baseScale": 1,
@@ -243,11 +238,11 @@
       }
     }
   ],
-  "evolutions": [
+"evolutions": [
     {
       "id": "aron_to_twilight",
       "variant": "item_interact",
-      "result": "aron twilight=true powdered=true",
+      "result": "aron twilight=true",
       "consumeHeldItem": false,
       "learnableMoves": [],
       "requirements": [],

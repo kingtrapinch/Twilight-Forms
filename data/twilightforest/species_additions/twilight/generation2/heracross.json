@@ -216,16 +216,11 @@
         {
           "id": "heracross_twilight_to_normal",
           "variant": "item_interact",
-          "result": "heracross twilight=false powdered=true",
+          "result": "heracross twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "baseScale": 1,
@@ -262,20 +257,15 @@
       }
     }
   ],
-  "evolutions": [
-        {
-          "id": "heracross_to_twilight",
-          "variant": "item_interact",
-          "result": "heracross twilight=true powdered=true",
-          "consumeHeldItem": false,
-          "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
-        }
-      ]
+"evolutions": [
+    {
+      "id": "heracross_to_twilight",
+      "variant": "item_interact",
+      "result": "heracross twilight=true",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
+    }
+  ]
 }

@@ -136,15 +136,10 @@
         {
           "id": "aegislash_twilight_to_normal",
           "variant": "item_interact",
-          "result": "aegislash twilight=false powdered=true",
+          "result": "aegislash twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
+          "requirements": [],
           "requiredContext": "twilightforest:transformation_powder"
         }
       ],
@@ -275,7 +270,7 @@
     {
       "id": "aegislash_to_twilight",
       "variant": "item_interact",
-      "result": "aegislash twilight=true powdered=true",
+      "result": "aegislash twilight=true",
       "consumeHeldItem": false,
       "learnableMoves": [],
       "requirements": [],

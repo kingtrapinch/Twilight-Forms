@@ -196,16 +196,11 @@
         {
           "id": "parasect_twilight_to_normal",
           "variant": "item_interact",
-          "result": "parasect twilight=false powdered=true",
+          "result": "parasect twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "baseScale": 0.8,
@@ -228,20 +223,15 @@
       "cannotDynamax": false
     }
   ],
-  "evolutions": [
-        {
-          "id": "parasect_to_twilight",
-          "variant": "item_interact",
-          "result": "parasect twilight=true powdered=true",
-          "consumeHeldItem": false,
-          "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
-        }
-      ]
+"evolutions": [
+    {
+      "id": "parasect_to_twilight",
+      "variant": "item_interact",
+      "result": "parasect twilight=true",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
+    }
+  ]
 }

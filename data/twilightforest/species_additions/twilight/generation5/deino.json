@@ -189,16 +189,11 @@
         {
           "id": "deino_twilight_to_normal",
           "variant": "item_interact",
-          "result": "deino twilight=false powdered=true",
+          "result": "deino twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "baseScale": 0.75,
@@ -226,7 +221,7 @@
     {
       "id": "deino_to_twilight",
       "variant": "item_interact",
-      "result": "deino twilight=true powdered=true",
+      "result": "deino twilight=true",
       "consumeHeldItem": false,
       "learnableMoves": [],
       "requirements": [],
