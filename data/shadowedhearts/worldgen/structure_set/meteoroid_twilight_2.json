@@ -5,6 +5,9 @@
       "modid": "shadowedhearts"
     }
   ],
+  "fabric:load_conditions": [
+    { "condition": "fabric:all_mods_loaded", "values": ["shadowedhearts"] }
+  ],
   "structures": [
     {
       "structure": "shadowedhearts:meteoroid_twilight",

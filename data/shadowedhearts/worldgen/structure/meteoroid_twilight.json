@@ -5,6 +5,9 @@
       "modid": "shadowedhearts"
     }
   ],
+  "fabric:load_conditions": [
+    { "condition": "fabric:all_mods_loaded", "values": ["shadowedhearts"] }
+  ],
   "type": "shadowedhearts:meteoroid",
   "biomes": "#cobblemon:has_meteoroid",
   "step": "surface_structures",

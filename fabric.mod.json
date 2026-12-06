@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "twilightforms",
+  "version": "4.1",
+  "name": "Twilight Forms by KingTrapinch",
+  "description": "A Minecraft Cobblemon mod that adds 50+ custom Twilight Forest forms and over 250+ spawns to the Twilight Forest dimension. Requires the Cobblemon and Twilight Forest mods.",
+  "authors": ["KingTrapinch"],
+  "license": "MIT",
+  "icon": "pack.png",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": ">=1.21.1",
+    "cobblemon": ">=1.8",
+    "twilightforest": ">=4.6.2780"
+  },
+  "recommends": {
+    "shadowedhearts": "*"
+  }
+}
