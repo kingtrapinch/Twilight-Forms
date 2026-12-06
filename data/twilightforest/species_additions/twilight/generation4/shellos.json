@@ -1,13 +1,11 @@
 {
   "target": "cobblemon:shellos",
-    "aspects": [
-    "west-sea"
-  ],
   "forms": [
     {
       "implemented": true,
       "aspects": [
-        "twilight"
+        "twilight",
+        "west-sea"
       ],
       "nationalPokedexNumber": 422,
       "name": "Twilight",
@@ -201,7 +199,7 @@
         {
           "id": "shellos_gastrodon_twilight",
           "variant": "level_up",
-          "result": "gastrodon twilight",
+          "result": "gastrodon twilight sea=east",
           "consumeHeldItem": false,
           "learnableMoves": [],
           "requirements": [
@@ -228,18 +226,17 @@
         "east-sea"
       ],
       "evolutions": [
-    {
-      "id": "shellos_east_to_twilight",
-      "variant": "item_interact",
-      "result": "shellos twilight=true",
-      "consumeHeldItem": false,
-      "learnableMoves": [],
-      "requirements": [],
-      "requiredContext": "twilightforest:transformation_powder"
+        {
+          "id": "shellos_east_to_twilight",
+          "variant": "item_interact",
+          "result": "shellos twilight=true sea=west",
+          "consumeHeldItem": false,
+          "learnableMoves": [],
+          "requirements": [],
+          "requiredContext": "twilightforest:transformation_powder"
+        }
+      ]
     }
-  ]
-    }
-
   ],
   "evolutions": [
     {
