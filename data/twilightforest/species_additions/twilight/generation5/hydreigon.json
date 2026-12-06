@@ -9,7 +9,9 @@
       "nationalPokedexNumber": 635,
       "primaryType": "dragon",
       "secondaryType": "fire",
-      "abilities": ["multiscale"],
+      "abilities": [
+        "multiscale"
+      ],
       "drops": {
         "amount": 4,
         "entries": [
@@ -78,10 +80,10 @@
             }
           },
           "LAND": {
-            "key": "cobblemon:land/horse",
-            "rideSounds": [],
             "canJump": false,
             "canSprint": false,
+            "key": "cobblemon:land/horse",
+            "rideSounds": [],
             "stats": {
               "ACCELERATION": "10-40",
               "JUMP": "10-40",
@@ -93,134 +95,10 @@
         },
         "seats": [
           {
-            "offset": {
-              "x": 0.0,
-              "y": 0.0,
-              "z": 0.0
-            },
-            "poseOffsets": [
-              {
-                "offset": {
-                  "x": 8.215185e-5,
-                  "y": -2.4957511,
-                  "z": 0.10059106
-                },
-                "poseTypes": ["STAND"]
-              },
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -2.350149,
-                  "z": -0.12232086
-                },
-                "poseTypes": ["WALK"]
-              },
-              {
-                "offset": {
-                  "x": 8.215185e-5,
-                  "y": -2.4957511,
-                  "z": 0.10059106
-                },
-                "poseTypes": ["HOVER"]
-              },
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -2.350149,
-                  "z": -0.12232086
-                },
-                "poseTypes": ["FLY"]
-              },
-              {
-                "offset": {
-                  "x": -0.14792234,
-                  "y": -2.248415,
-                  "z": 0.18036754
-                },
-                "poseTypes": ["FLOAT"]
-              },
-              {
-                "offset": {
-                  "x": -0.14792234,
-                  "y": -2.248415,
-                  "z": 0.18036754
-                },
-                "poseTypes": ["SWIM"]
-              },
-              {
-                "offset": {
-                  "x": -0.14792234,
-                  "y": -2.248415,
-                  "z": 0.18036754
-                },
-                "poseTypes": ["GLIDE"]
-              }
-            ]
+            "locator": "seat_1"
           },
           {
-            "offset": {
-              "x": 0.0,
-              "y": 0.0,
-              "z": 0.0
-            },
-            "poseOffsets": [
-              {
-                "offset": {
-                  "x": -0.0018294463,
-                  "y": -1.9147544,
-                  "z": 0.66856575
-                },
-                "poseTypes": ["STAND"]
-              },
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -1.9790326,
-                  "z": 0.529425
-                },
-                "poseTypes": ["WALK"]
-              },
-              {
-                "offset": {
-                  "x": -0.0018294463,
-                  "y": -1.9147544,
-                  "z": 0.66856575
-                },
-                "poseTypes": ["HOVER"]
-              },
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -1.9790326,
-                  "z": 0.529425
-                },
-                "poseTypes": ["FLY"]
-              },
-              {
-                "offset": {
-                  "x": -0.39855194,
-                  "y": -1.6268008,
-                  "z": 0.5169395
-                },
-                "poseTypes": ["FLOAT"]
-              },
-              {
-                "offset": {
-                  "x": -0.39855194,
-                  "y": -1.6268008,
-                  "z": 0.5169395
-                },
-                "poseTypes": ["SWIM"]
-              },
-              {
-                "offset": {
-                  "x": -0.39855194,
-                  "y": -1.6268008,
-                  "z": 0.5169395
-                },
-                "poseTypes": ["GLIDE"]
-              }
-            ]
+            "locator": "seat_2"
           }
         ]
       },
@@ -243,7 +121,9 @@
           }
         },
         "resting": {
-          "times": ["any"],
+          "times": [
+            "any"
+          ],
           "drowsyChance": 0.0014,
           "rouseChance": 0.0042
         },
@@ -255,7 +135,9 @@
       "baseExperienceYield": 300,
       "experienceGroup": "slow",
       "eggCycles": 40,
-      "eggGroups": ["dragon"],
+      "eggGroups": [
+        "dragon"
+      ],
       "moves": [
         "1:flameburst",
         "1:heatwave",
@@ -401,8 +283,13 @@
         "tutor:uproar",
         "tutor:zenheadbutt"
       ],
-      "labels": ["gen5", "pseudo_legendary"],
-      "pokedex": ["cobblemon.species.hydreigon-twilight.desc"],
+      "labels": [
+        "gen5",
+        "pseudo_legendary"
+      ],
+      "pokedex": [
+        "cobblemon.species.hydreigon-twilight.desc"
+      ],
       "preEvolution": "zweilous twilight",
       "evolutions": [
         {
@@ -411,8 +298,8 @@
           "result": "hydreigon twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-                "requirements": [],
-      "requiredContext": "twilightforest:transformation_powder"
+          "requirements": [],
+          "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "baseScale": 1.3,
@@ -432,7 +319,9 @@
       },
       "height": 18,
       "weight": 1600,
-      "aspects": ["twilight"],
+      "aspects": [
+        "twilight"
+      ],
       "cannotDynamax": false
     }
   ],

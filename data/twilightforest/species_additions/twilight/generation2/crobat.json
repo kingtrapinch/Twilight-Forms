@@ -1,10 +1,12 @@
 {
-  "target":"cobblemon:crobat",
+  "target": "cobblemon:crobat",
   "implemented": true,
   "forms": [
     {
       "implemented": true,
-      "aspects": ["twilight"],
+      "aspects": [
+        "twilight"
+      ],
       "nationalPokedexNumber": 169,
       "name": "Twilight",
       "primaryType": "ice",
@@ -70,7 +72,7 @@
             "avoidsWater": true
           },
           "walk": {
-            "canWalk": false
+            "canWalk": true
           }
         },
         "resting": {
@@ -88,6 +90,70 @@
           "willFlee": false
         }
       },
+    "riding": {
+        "behaviours": {
+            "AIR": {
+                "key": "cobblemon:air/bird",
+                "rideSounds": [
+                    {
+                        "muffleEnabled": true,
+                        "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                        "playForNonPassengers": false,
+                        "playForPassengers": true,
+                        "soundLocation": "cobblemon:ride.loop.wind.stereo",
+                        "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+                    },
+                    {
+                        "muffleEnabled": true,
+                        "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                        "playForNonPassengers": true,
+                        "playForPassengers": false,
+                        "soundLocation": "cobblemon:ride.loop.wind.mono",
+                        "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+                    },
+                    {
+                        "muffleEnabled": true,
+                        "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                        "playForNonPassengers": false,
+                        "playForPassengers": true,
+                        "soundLocation": "cobblemon:ride.loop.leather.stereo",
+                        "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+                    },
+                    {
+                        "muffleEnabled": true,
+                        "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                        "playForNonPassengers": true,
+                        "playForPassengers": false,
+                        "soundLocation": "cobblemon:ride.loop.leather.mono",
+                        "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+                    }
+                ],
+                "stats": {
+                    "ACCELERATION": "25-55",
+                    "JUMP": "40-75",
+                    "SKILL": "55-85",
+                    "SPEED": "30-65",
+                    "STAMINA": "45-75"
+                }
+            },
+            "LAND": {
+                "key": "cobblemon:land/horse",
+                "rideSounds": [],
+                "stats": {
+                    "ACCELERATION": "35-55",
+                    "JUMP": "25-45",
+                    "SKILL": "10-25",
+                    "SPEED": "25-40",
+                    "STAMINA": "20-30"
+                }
+            }
+        },
+        "seats": [
+            {
+                "locator": "seat_1"
+            }
+        ]
+    },
       "drops": {
         "amount": 3,
         "entries": [
@@ -242,13 +308,13 @@
           "result": "crobat twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-                "requirements": [],
-      "requiredContext": "twilightforest:transformation_powder"
+          "requirements": [],
+          "requiredContext": "twilightforest:transformation_powder"
         }
       ]
     }
   ],
-"evolutions": [
+  "evolutions": [
     {
       "id": "crobat_to_twilight",
       "variant": "item_interact",

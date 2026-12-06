@@ -5,10 +5,20 @@
   "forms": [
     {
       "name": "Twilight",
+      "aspects": [
+        "twilight"
+      ],
       "nationalPokedexNumber": 357,
       "primaryType": "grass",
       "secondaryType": "dragon",
-      "abilities": ["sheerforce", "harvest", "h:longreach"],
+      "abilities": [
+        "sheerforce",
+        "harvest",
+        "h:longreach"
+      ],
+      "pokedex": [
+        "cobblemon.species.tropius-twilight.desc"
+      ],
       "baseStats": {
         "hp": 125,
         "attack": 90,
@@ -61,134 +71,10 @@
         },
         "seats": [
           {
-            "offset": {
-              "x": 0.0,
-              "y": 0.0,
-              "z": 0.0
-            },
-            "poseOffsets": [
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -1.8254058,
-                  "z": 0.15769657
-                },
-                "poseTypes": ["STAND"]
-              },
-              {
-                "offset": {
-                  "x": 0.013345428,
-                  "y": -1.732322,
-                  "z": -0.06867646
-                },
-                "poseTypes": ["WALK"]
-              },
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -2.1942434,
-                  "z": 0.5235736
-                },
-                "poseTypes": ["HOVER"]
-              },
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -2.1268878,
-                  "z": -0.2481366
-                },
-                "poseTypes": ["FLY"]
-              },
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -1.8254058,
-                  "z": 0.15769657
-                },
-                "poseTypes": ["FLOAT"]
-              },
-              {
-                "offset": {
-                  "x": 0.013345428,
-                  "y": -1.732322,
-                  "z": -0.06867646
-                },
-                "poseTypes": ["SWIM"]
-              },
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -1.8254058,
-                  "z": 0.15769657
-                },
-                "poseTypes": ["GLIDE"]
-              }
-            ]
+            "locator": "seat_1"
           },
           {
-            "offset": {
-              "x": 0.0,
-              "y": 0.0,
-              "z": 0.0
-            },
-            "poseOffsets": [
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -1.6761794,
-                  "z": 1.0199684
-                },
-                "poseTypes": ["STAND"]
-              },
-              {
-                "offset": {
-                  "x": 0.044901088,
-                  "y": -1.7613883,
-                  "z": 0.8053606
-                },
-                "poseTypes": ["WALK"]
-              },
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -1.5974064,
-                  "z": 1.1635473
-                },
-                "poseTypes": ["HOVER"]
-              },
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -2.2107234,
-                  "z": 0.6229276
-                },
-                "poseTypes": ["FLY"]
-              },
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -1.6761794,
-                  "z": 1.0199684
-                },
-                "poseTypes": ["FLOAT"]
-              },
-              {
-                "offset": {
-                  "x": 0.044901088,
-                  "y": -1.7613883,
-                  "z": 0.8053606
-                },
-                "poseTypes": ["SWIM"]
-              },
-              {
-                "offset": {
-                  "x": 0.0,
-                  "y": -1.6761794,
-                  "z": 1.0199684
-                },
-                "poseTypes": ["GLIDE"]
-              }
-            ]
+            "locator": "seat_2"
           }
         ]
       },
@@ -220,7 +106,9 @@
         },
         "resting": {
           "canSleep": true,
-          "times": ["any"],
+          "times": [
+            "any"
+          ],
           "drowsyChance": 0.0333,
           "rouseChance": 0.0042
         }
@@ -231,7 +119,10 @@
       "baseExperienceYield": 161,
       "experienceGroup": "slow",
       "eggCycles": 25,
-      "eggGroups": ["monster", "grass"],
+      "eggGroups": [
+        "monster",
+        "grass"
+      ],
       "moves": [
         "1:leafstorm",
         "1:moonblast",
@@ -366,9 +257,9 @@
         "tutor:twister",
         "tutor:worryseed"
       ],
-      "labels": ["gen3"],
-      "pokedex": ["cobblemon.species.tropius-twilight.desc"],
-      "aspects": ["twilight"],
+      "labels": [
+        "gen3"
+      ],
       "evolutions": [
         {
           "id": "tropius_twilight_to_normal",
@@ -376,8 +267,8 @@
           "result": "tropius twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-                "requirements": [],
-      "requiredContext": "twilightforest:transformation_powder"
+          "requirements": [],
+          "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "baseScale": 1.6,

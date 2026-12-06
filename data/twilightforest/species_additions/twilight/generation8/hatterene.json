@@ -180,121 +180,44 @@
           "result": "hatterene twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-                "requirements": [],
-      "requiredContext": "twilightforest:transformation_powder"
+          "requirements": [],
+          "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "riding": {
-          "behaviours": {
-            "AIR": {
-              "key": "cobblemon:air/hover",
-              "rideSounds": [],
-              "stats": {
-                "ACCELERATION": "65-90",
-                "JUMP": "45-65",
-                "SKILL": "35-50",
-                "SPEED": "30-45",
-                "STAMINA": "5-15"
-              }
+        "behaviours": {
+          "AIR": {
+            "key": "cobblemon:air/hover",
+            "rideSounds": [],
+            "stats": {
+              "ACCELERATION": "65-90",
+              "JUMP": "45-65",
+              "SKILL": "35-50",
+              "SPEED": "30-45",
+              "STAMINA": "5-15"
             }
-          },
-          "seats": [
-            {
-              "offset": {
-                "x": 0.0,
-                "y": 0.0,
-                "z": 0.0
-              },
-              "poseOffsets": [
-                {
-                  "offset": {
-                    "x": 0.019022975,
-                    "y": -1.2183496,
-                    "z": 0.24997671
-                  },
-                  "poseTypes": [
-                    "STAND"
-                  ]
-                },
-                {
-                  "offset": {
-                    "x": 0.023236014,
-                    "y": -1.2679962,
-                    "z": 0.12823626
-                  },
-                  "poseTypes": [
-                    "WALK"
-                  ]
-                },
-                {
-                  "offset": {
-                    "x": 0.019022975,
-                    "y": -1.2183496,
-                    "z": 0.24997671
-                  },
-                  "poseTypes": [
-                    "HOVER"
-                  ]
-                },
-                {
-                  "offset": {
-                    "x": 0.023236014,
-                    "y": -1.2679962,
-                    "z": 0.12823626
-                  },
-                  "poseTypes": [
-                    "FLY"
-                  ]
-                },
-                {
-                  "offset": {
-                    "x": 0.019022975,
-                    "y": -1.2183496,
-                    "z": 0.24997671
-                  },
-                  "poseTypes": [
-                    "FLOAT"
-                  ]
-                },
-                {
-                  "offset": {
-                    "x": 0.023236014,
-                    "y": -1.2679962,
-                    "z": 0.12823626
-                  },
-                  "poseTypes": [
-                    "SWIM"
-                  ]
-                },
-                {
-                  "offset": {
-                    "x": 0.019022975,
-                    "y": -1.2183496,
-                    "z": 0.24997671
-                  },
-                  "poseTypes": [
-                    "GLIDE"
-                  ]
-                }
-              ]
-            }
-          ]
+          }
         },
+        "seats": [
+          {
+            "locator": "seat_1"
+          }
+        ]
+      },
       "behaviour": {
         "herd": {
           "maxSize": "4"
         },
         "moving": {
-            "fly": {
-              "canFly": true
-            },
-            "swim": {
-              "avoidsWater": true
-            },
-            "walk": {
-              "canWalk": false
-            }
-
+          "fly": {
+            "canFly": true
+          },
+          "swim": {
+            "avoidsWater": true
+          },
+          "walk": {
+            "canWalk": false
+          }
         },
         "combat": {
           "willDefendSelf": true,
@@ -311,7 +234,7 @@
       }
     }
   ],
-"evolutions": [
+  "evolutions": [
     {
       "id": "hatterene_to_twilight",
       "variant": "item_interact",

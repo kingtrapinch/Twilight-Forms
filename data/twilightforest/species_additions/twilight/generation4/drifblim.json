@@ -8,7 +8,10 @@
       "nationalPokedexNumber": 426,
       "primaryType": "ghost",
       "secondaryType": "fire",
-      "abilities": ["levitate", "h:sniper"],
+      "abilities": [
+        "levitate",
+        "h:sniper"
+      ],
       "drops": {
         "amount": 2,
         "entries": [
@@ -36,22 +39,75 @@
       "baseExperienceYield": 174,
       "experienceGroup": "fluctuating",
       "eggCycles": 30,
-      "eggGroups": ["amorphous"],
+      "eggGroups": [
+        "amorphous"
+      ],
       "behaviour": {
+        "combat": {
+          "willDefendOwner": true
+        },
+        "herd": {
+          "maxSize": 7,
+          "toleratedLeaders": [
+            {
+              "pokemon": "drifblim twilight",
+              "tier": 1
+            }
+          ]
+        },
         "moving": {
           "fly": {
             "canFly": true
+          },
+          "swim": {
+            "avoidsWater": true
+          },
+          "walk": {
+            "canWalk": false
           }
         },
         "resting": {
-          "canSleep": false
+          "canSleep": true,
+          "drowsyChance": 0.0003,
+          "rouseChance": 0.0042
+        }
+      },
+      "riding": {
+        "behaviours": {
+          "AIR": {
+            "key": "cobblemon:air/hover",
+            "rideSounds": [
+              {
+                "muffleEnabled": true,
+                "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                "playForNonPassengers": false,
+                "playForPassengers": true,
+                "soundLocation": "cobblemon:ride.loop.wind.stereo",
+                "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+              },
+              {
+                "muffleEnabled": true,
+                "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                "playForNonPassengers": true,
+                "playForPassengers": false,
+                "soundLocation": "cobblemon:ride.loop.wind.mono",
+                "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+              }
+            ],
+            "stats": {
+              "ACCELERATION": "10-20",
+              "JUMP": "60-100",
+              "SKILL": "15-25",
+              "SPEED": "5-15",
+              "STAMINA": "40-80"
+            }
+          }
         },
-        "combat": {
-          "willDefendSelf": true,
-          "willDefendOwner": true,
-          "willFlee": false
-        },
-        "fireImmune": false
+        "seats": [
+          {
+            "locator": "seat_1"
+          }
+        ]
       },
       "moves": [
         "1:overheat",
@@ -179,8 +235,12 @@
         "tutor:telekinesis",
         "tutor:trick"
       ],
-      "labels": ["gen4"],
-      "pokedex": ["cobblemon.species.drifblim-twilight.desc"],
+      "labels": [
+        "gen4"
+      ],
+      "pokedex": [
+        "cobblemon.species.drifblim-twilight.desc"
+      ],
       "preEvolution": "drifloon twilight",
       "evolutions": [
         {
@@ -189,8 +249,8 @@
           "result": "drifblim twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-                "requirements": [],
-      "requiredContext": "twilightforest:transformation_powder"
+          "requirements": [],
+          "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "baseScale": 1.2,
@@ -210,7 +270,9 @@
       },
       "height": 12,
       "weight": 150,
-      "aspects": ["twilight"],
+      "aspects": [
+        "twilight"
+      ],
       "cannotDynamax": false
     }
   ],

@@ -36,6 +36,26 @@
           "willFlee": false
         }
       },
+      "riding": {
+        "behaviours": {
+            "LAND": {
+                "key": "cobblemon:land/horse",
+                "rideSounds": [],
+                "stats": {
+                    "ACCELERATION": "50-70",
+                    "JUMP": "0-15",
+                    "SKILL": "45-65",
+                    "SPEED": "15-30",
+                    "STAMINA": "15-30"
+                }
+            }
+        },
+        "seats": [
+            {
+                "locator": "seat_1"
+            }
+        ]
+    },
       "catchRate": 75,
       "maleRatio": 0.5,
       "shoulderMountable": false,

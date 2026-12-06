@@ -29,6 +29,18 @@
 					]
 				},
 				{
+					"name": "locator_seat_1",
+					"parent": "torso",
+					"pivot": [0, 15.1, 7.25],
+					"rotation": [-12.5, 0, 0],
+					"locators": {
+						"seat_1": {
+							"offset": [0, 15.1, 7.25],
+							"rotation": [5, 0, 0]
+						}
+					}
+				},
+				{
 					"name": "beard",
 					"parent": "torso",
 					"pivot": [0, 1, 0.25],
