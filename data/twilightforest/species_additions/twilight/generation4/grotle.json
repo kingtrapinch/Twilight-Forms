@@ -30,7 +30,7 @@
                     "variant": "held_item"
                 }
             ],
-            "result": "torterra tree=canopy",
+            "result": "torterra twilight-tree=canopy",
             "variant": "level_up"
         },
         {
@@ -65,7 +65,7 @@
                     "variant": "held_item"
                 }
             ],
-            "result": "torterra tree=twilightoak",
+            "result": "torterra twilight-tree=twilightoak",
             "variant": "level_up"
         },
         {
@@ -100,7 +100,7 @@
                     "variant": "held_item"
                 }
             ],
-            "result": "torterra tree=fireswamp",
+            "result": "torterra twilight-tree=fireswamp",
             "variant": "level_up"
         },
         {
@@ -131,7 +131,7 @@
                     "variant": "held_item"
                 }
             ],
-            "result": "torterra tree=darkwood",
+            "result": "torterra twilight-tree=darkwood",
             "variant": "level_up"
         }
     ]

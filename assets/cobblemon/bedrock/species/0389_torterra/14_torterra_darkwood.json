@@ -4,7 +4,7 @@
   "variations": [
     {
       "aspects": [
-        "tree-darkwood"
+        "twilight-tree-darkwood"
       ],
       "model": "cobblemon:torterra_darkwood.geo",
       "texture": "cobblemon:textures/pokemon/0389_torterra/torterra_darkwood.png",
@@ -13,14 +13,14 @@
     {
       "aspects": [
         "shiny",
-        "tree-darkwood"
+        "twilight-tree-darkwood"
       ],
       "texture": "cobblemon:textures/pokemon/0389_torterra/torterra_darkwood_shiny.png"
     },
     {
       "aspects": [
         "alpha_eyes",
-        "tree-darkwood"
+        "twilight-tree-darkwood"
       ],
       "layers": [
         {

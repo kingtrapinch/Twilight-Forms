@@ -1,0 +1,13 @@
+{
+  "type": "choice",
+  "keys": ["twilight-tree"],
+  "default": "none",
+  "choices": [
+    "canopy",
+    "twilightoak",
+    "fireswamp",
+    "darkwood"
+  ],
+  "isAspect": true,
+  "aspectFormat": "twilight-tree-{{choice}}"
+}

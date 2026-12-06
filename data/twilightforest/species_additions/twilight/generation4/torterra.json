@@ -4,7 +4,7 @@
   "forms": [
     {
       "name": "Fireswamp",
-      "aspects": ["tree-fireswamp"],
+      "aspects": ["twilight-tree-fireswamp"],
       "primaryType": "grass",
       "secondaryType": "ground",
       "abilities": [
@@ -18,7 +18,7 @@
     },
     {
       "name": "Darkwood",
-      "aspects": ["tree-darkwood"],
+      "aspects": ["twilight-tree-darkwood"],
       "primaryType": "grass",
       "secondaryType": "ground",
       "abilities": [
@@ -32,7 +32,7 @@
     },
     {
       "name": "Canopy",
-      "aspects": ["tree-canopy"],
+      "aspects": ["twilight-tree-canopy"],
       "primaryType": "grass",
       "secondaryType": "ground",
       "abilities": [
@@ -46,7 +46,7 @@
     },
     {
       "name": "TwilightOak",
-      "aspects": ["tree-twilightoak"],
+      "aspects": ["twilight-tree-twilightoak"],
       "primaryType": "grass",
       "secondaryType": "ground",
       "abilities": [

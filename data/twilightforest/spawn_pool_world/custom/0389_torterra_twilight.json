@@ -5,7 +5,7 @@
     "spawns": [
         {
             "id": "torterra-twilight-canopy",
-            "pokemon": "torterra tree=canopy",
+            "pokemon": "torterra twilight-tree=canopy",
             "presets": [
                 "natural_twilight"
             ],
@@ -22,7 +22,7 @@
         },
         {
             "id": "torterra-twilight-twilightoak",
-            "pokemon": "torterra tree=twilightoak",
+            "pokemon": "torterra twilight-tree=twilightoak",
             "presets": [
                 "natural_twilight"
             ],
@@ -39,7 +39,7 @@
         },
         {
             "id": "torterra-twilight-fireswamp",
-            "pokemon": "torterra tree=fireswamp",
+            "pokemon": "torterra twilight-tree=fireswamp",
             "presets": [
                 "natural"
             ],
@@ -56,7 +56,7 @@
         },
         {
             "id": "torterra-twilight-darkwood",
-            "pokemon": "torterra tree=darkwood",
+            "pokemon": "torterra twilight-tree=darkwood",
             "presets": [
                 "natural"
             ],

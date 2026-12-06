@@ -4,7 +4,7 @@
   "variations": [
     {
       "aspects": [
-        "tree-fireswamp"
+        "twilight-tree-fireswamp"
       ],
       "poser": "cobblemon:torterra",
       "model": "cobblemon:torterra_fireswamp.geo",
@@ -13,7 +13,7 @@
     },
     {
       "aspects": [
-        "tree-fireswamp",
+        "twilight-tree-fireswamp",
         "shiny"
       ],
       "texture": "cobblemon:textures/pokemon/0389_torterra/torterra_fireswamp_shiny.png"
@@ -21,7 +21,7 @@
     {
       "aspects": [
         "alpha_eyes",
-        "tree-fireswamp"
+        "twilight-tree-fireswamp"
       ],
       "layers": [
         {

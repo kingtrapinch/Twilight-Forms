@@ -4,7 +4,7 @@
   "variations": [
     {
       "aspects": [
-        "tree-twilightoak"
+        "twilight-tree-twilightoak"
       ],
       "model": "cobblemon:torterra_twilightoak.geo",
       "texture": "cobblemon:textures/pokemon/0389_torterra/torterra_twilightoak.png",
@@ -13,14 +13,14 @@
     {
       "aspects": [
         "shiny",
-        "tree-twilightoak"
+        "twilight-tree-twilightoak"
       ],
       "texture": "cobblemon:textures/pokemon/0389_torterra/torterra_twilightoak_shiny.png"
     },
     {
       "aspects": [
         "alpha_eyes",
-        "tree-twilightoak"
+        "twilight-tree-twilightoak"
       ],
       "layers": [
         {
