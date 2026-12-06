@@ -472,23 +472,13 @@
         {
           "id": "golurk_twilight_to_normal",
           "variant": "item_interact",
-          "result": "golurk twilight=false powdered=true",
+          "result": "golurk twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
-      "hitbox": {
-        "width": 1.4,
-        "height": 3.5,
-        "fixed": false
-      },
       "baseFriendship": 50,
       "evYield": {
         "hp": 0,
@@ -507,7 +497,7 @@
     {
       "id": "golurk_to_twilight",
       "variant": "item_interact",
-      "result": "golurk twilight=true powdered=true",
+      "result": "golurk twilight=true",
       "consumeHeldItem": false,
       "learnableMoves": [],
       "requirements": [],

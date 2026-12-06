@@ -41,7 +41,7 @@
         "amount": 5,
         "entries": [
           {
-            "item": "minecraft:gold_hoe",
+            "item": "minecraft:golden_hoe",
             "quantityRange": "0-1"
           },
           {
@@ -211,7 +211,9 @@
       "labels": [
         "gen7"
       ],
+      "pokedex": ["cobblemon.species.marowak-twilight.desc"],
       "aspects": [
+        "twilight"
       ],
       "height": 10,
       "weight": 340,
@@ -231,36 +233,26 @@
         {
           "id": "marowak_twilight_to_normal",
           "variant": "item_interact",
-          "result": "marowak twilight=false powdered=true",
+          "result": "marowak twilight=false",
           "consumeHeldItem": false,
           "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
+                "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
         }
       ],
       "cannotDynamax": false,
       "battleOnly": false
     }
   ],
-  "evolutions": [
-        {
-          "id": "marowak_to_twilight",
-          "variant": "item_interact",
-          "result": "marowak twilight=true powdered=true",
-          "consumeHeldItem": false,
-          "learnableMoves": [],
-          "requirements": [
-              {
-                "variant": "properties",
-                "target": "powdered=false"
-              }
-            ],
-          "requiredContext": "twilightforest:transformation_powder"
-        }
-      ]
+"evolutions": [
+    {
+      "id": "marowak_to_twilight",
+      "variant": "item_interact",
+      "result": "marowak twilight=true",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [],
+      "requiredContext": "twilightforest:transformation_powder"
+    }
+  ]
 }
