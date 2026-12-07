@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:lycanroc",
+  "order": 7,
+  "variations": [
+    {
+      "aspects": ["twilight"],
+      "poser": "cobblemon:lycanroc",
+      "model": "cobblemon:lycanroc_twilight.geo",
+      "texture": "cobblemon:textures/pokemon/0633_lycanroc/lycanroc_twilight.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "twilight",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0633_lycanroc/lycanroc_twilight_shiny.png"
+    },
+     {
+      "aspects": [
+        "twilight",
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0633_lycanroc/lycanroc_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

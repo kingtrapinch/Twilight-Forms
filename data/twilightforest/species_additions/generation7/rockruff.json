@@ -1,0 +1,63 @@
+{
+  "target": "cobblemon:rockruff",
+  "implemented": true,
+  "forms": [
+    {
+      "name": "Dusk",
+      "aspects": [
+        "dusk-form"
+      ],
+      "abilities": [
+        "owntempo",
+        "h:owntempo"
+      ],
+      "evolutions": [
+        {
+          "id": "rockruff_lycanrocdusk",
+          "variant": "level_up",
+          "result": "lycanroc wolf_form=dusk",
+          "consumeHeldItem": false,
+          "learnableMoves": [
+            "thrash",
+            "crushclaw"
+          ],
+          "requirements": [
+            {
+              "variant": "level",
+              "minLevel": 25
+            },
+            {
+              "variant": "time_range",
+              "range": "dusk"
+            },
+            {
+              "variant": "biome",
+              "biomeAntiCondition": "#cobblemon:is_twilight"
+            }
+          ]
+        },
+        {
+          "id": "rockruff_lycanroctwilight",
+          "variant": "level_up",
+          "result": "lycanroc twilight",
+          "consumeHeldItem": false,
+          "learnableMoves": [
+            "thrash",
+            "crushclaw"
+          ],
+          "requirements": [
+            {
+              "variant": "level",
+              "minLevel": 25
+            },
+            {
+              "variant": "biome",
+              "biomeCondition": "#cobblemon:is_twilight"
+            }
+          ]
+        }
+      ],
+      "battleOnly": false
+    }
+  ]
+}
