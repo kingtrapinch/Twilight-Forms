@@ -106,12 +106,12 @@
     "pokedex": [
       "cobblemon.species.doublade-twilight.desc"
     ],
-    "preEvolution": "honedge",
+    "preEvolution": "honedge twilight",
     "evolutions": [
       {
         "id": "doublade_aegislash_twilight",
         "variant": "trade",
-        "result": "aegislash",
+        "result": "aegislash twilight",
         "consumeHeldItem": true,
         "learnableMoves": [
           "flamewheel"

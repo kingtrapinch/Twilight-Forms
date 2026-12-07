@@ -132,6 +132,7 @@
         "tutor:steelbeam",
         "tutor:wideguard"
       ],
+     "preEvolution": "doublade twilight",
       "evolutions": [
         {
           "id": "aegislash_twilight_to_normal",
