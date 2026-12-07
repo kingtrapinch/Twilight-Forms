@@ -1,23 +1,20 @@
 {
   "id": "cobblemon:dwebble-twilight",
   "speciesId": "cobblemon:dwebble",
-  "displayAspects": ["brick"],
+  "displayAspects": [],
   "conditionAspects": [],
+  "variations": [],
   "forms": [
     {
-      "displayForm": "brick-underbrick",
+      "displayForm": "Underbrick",
       "unlockForms": [
-        "brick-underbrick"
+        "Underbrick"
       ]
-    }
-  ],
-  "variations": [
+    },
     {
-      "displayName": "cobblemon.pokedex.variation.brick",
-      "icon": "cobblemon:textures/gui/pokedex/variation/material.png",
-      "aspects": [
-        "brick-underbrick",
-        "brick-mazestone"
+      "displayForm": "Mazestone",
+      "unlockForms": [
+        "Mazestone"
       ]
     }
   ]

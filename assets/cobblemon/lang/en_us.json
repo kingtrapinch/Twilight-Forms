@@ -11,22 +11,87 @@
   "cobblemon.ui.pokedex.info.form.torterra-fireswamp": "Fire Swamp",
   "cobblemon.ui.pokedex.info.form.torterra-darkwood": "Darkwood",
 
-  "cobblemon.pokedex.variation.brick": "Brick",
-  "cobblemon.ui.pokedex.info.form.brick-underbrick": "Underbrick",
-  "cobblemon.ui.pokedex.info.form.brick-mazestone": "Mazestone",
-
+  "cobblemon.species.torterra-twilight.desc": "Imbued with the energy of the Twilight Forest, this Pokémon has taken on new abilities. Ancient people imagined that beneath the Twilight Forest, a gigantic Torterra dwelled.",
+    
   "cobblemon.pokedex.variation.mushroom": "Mushroom",
-
   "cobblemon.species.miltank-mooshtank.name": "Mooshtank",
-  "cobblemon.species.mooshtank.desc": "Twilight Miltank, or Mooshtank, live in the dank fungal areas of the Twilight Labyrinth. Mooshtank are wonderful companions that can provide tasty mushroom stew in a pinch.",
+
+  "cobblemon.ui.pokedex.info.form.miltank-miltank": "Johtonian",
+  "cobblemon.ui.pokedex.info.form.miltank-mooshtank red": "Red Mushroom",
+  "cobblemon.ui.pokedex.info.form.miltank-mooshtank brown": "Brown Mushroom",
+
+
+  "cobblemon.species.miltank-johto.desc": "Miltank gives over five gallons of milk on a daily basis. Its sweet milk is enjoyed by children and grown-ups alike. People who can't drink milk turn it into yogurt and eat it instead.",
+
+  "cobblemon.species.miltank-mooshtank.desc": "Twilight Miltank, or Mooshtank, live in the dank fungal areas of the Twilight Labyrinth. Mooshtank are wonderful companions that can provide tasty mushroom stew in a pinch.",
+
+  "cobblemon.pokedex.variation.brick": "Brick",
+  "cobblemon.ui.pokedex.info.form.dwebble-underbrick": "Underbrick",
+  "cobblemon.ui.pokedex.info.form.dwebble-mazestone": "Mazestone",
+
+  "cobblemon.ui.pokedex.info.form.crustle-underbrick": "Underbrick",
+  "cobblemon.ui.pokedex.info.form.crustle-mazestone": "Mazestone",
+
+  "cobblemon.species.dwebble-twilight.desc": "These Pokémon are thought to have derived from the Helmet Crab. Rather than use discarded helmets, this Pokémon has adapted to use the bricks of the stronghold.",
+  "cobblemon.species.crustle-twilight.desc": "The Underbricks used for their shells are especially resilient against magic attacks. There have been rumors of some Crustle using bricks from the Labyrinth to achieve an even stronger exterior.",
+
+  "cobblemon.species.dwebble-mazestone.desc": "Dwebble with mazestone are not typically found in the wild. Only a trainer who has found the Mazebreaker pickaxe can break off a piece to give to Dwebble.",
+  "cobblemon.species.crustle-mazestone.desc": "The magical properties of the mazestone help keep Crustle fortified from both physical and special attacks. This is the strongest that a Crustle can get, and can only be achieved with the help of a trainer. Because of this, Mazestone Crustle tend to form a stronger bond with their trainer. However, trainers have also reported their Crustle becoming more vain as a result of this transformation.",
+
+
+
+  "cobblemon.ui.pokedex.info.form.wooloo-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.dubwool-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.deerling-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.sawsbuck-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.tropius-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.paras-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.parasect-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.ekans-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.arbok-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.ralts-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.kirlia-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.gardevoir-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.gallade-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.golett-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.golurk-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.venipede-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.whirlipede-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.scolipede-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.cubone-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.marowak-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.aron-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.lairon-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.aggron-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.fidough-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.dachsbun-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.nickit-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.thievul-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.tangela-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.tangrowth-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.deino-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.zweilous-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.hydreigon-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.pinsir-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.drifloon-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.drifblim-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.heracross-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.honedge-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.doublade-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.aegislash-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.darumaka-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.darmanitan-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.zubat-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.golbat-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.crobat-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.shellos-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.gastrodon-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.hatenna-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.hattrem-twilight": "Twilight",
+  "cobblemon.ui.pokedex.info.form.hatterene-twilight": "Twilight",
 
   "cobblemon.species.necromarrow.name": "Necromarrow",
   "cobblemon.species.necromarrow.desc": "Weilding the mystical power of the Twilight Lich's septer, this Pokémon can summon an undead army of its ancestors.",
-
-  "cobblemon.species.dwebble-twilight.desc": "These Pokémon are thought to have derived from the Helmet Crab. Rather than use discarded helmets, this Pokémon has adapted to use the bricks of the stronghold.",
-  "cobblemon.species.crustle-twilight.desc": "The Underbricks used for their shells are especially resilient against magic attacks. There have been rumors of some Crustle using Labyrinth Bricks to achieve an even stronger exterior.",
-
-  "cobblemon.species.torterra-twilight.desc": "Imbued with the energy of the Twilight Forest, this Pokémon has taken on new abilities. Ancient people imagined that beneath the Twilight Forest, a gigantic Torterra dwelled.",
 
   "cobblemon.species.wooloo-twilight.desc": "Their technicolor wool shines a briliant blue in direct moonlight. Their natural enemy is Poochyena.",
   "cobblemon.species.dubwool-twilight.desc": "Their large horns and thick wool can protect them against most attacks. Even a fully grown Mightyena leave these Pokémon alone. ",

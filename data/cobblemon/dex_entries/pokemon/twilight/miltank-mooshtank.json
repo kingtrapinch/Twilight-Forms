@@ -1,24 +1,20 @@
 {
   "id": "cobblemon:miltank-mooshtank",
   "speciesId": "cobblemon:miltank",
-  "displayAspects": ["mooshtank"],
+  "displayAspects": [],
   "conditionAspects": [],
+  "variations": [],
   "forms": [
     {
-      "displayForm":"Mooshtank Red",
+      "displayForm": "Mooshtank Red",
       "unlockForms": [
-        "Mooshtank Red",
-        "Mooshtank Brown"
+        "Mooshtank Red"
       ]
-    }
-  ],
-  "variations": [
+    },
     {
-      "displayName": "cobblemon.pokedex.variation.mushroom",
-      "icon": "cobblemon:textures/gui/pokedex/variation/flower.png",
-      "aspects": [
-        "mooshtank-red",
-        "mooshtank-brown"
+      "displayForm": "Mooshtank Brown",
+      "unlockForms": [
+        "Mooshtank Brown"
       ]
     }
   ]

@@ -4,8 +4,7 @@
     {
       "implemented": true,
       "aspects": [
-        "twilight",
-        "west-sea"
+        "twilight"
       ],
       "nationalPokedexNumber": 422,
       "name": "Twilight",
@@ -199,7 +198,7 @@
         {
           "id": "shellos_gastrodon_twilight",
           "variant": "level_up",
-          "result": "gastrodon twilight sea=east",
+          "result": "gastrodon twilight",
           "consumeHeldItem": false,
           "learnableMoves": [],
           "requirements": [
@@ -212,7 +211,7 @@
         {
           "id": "shellos_twilight_to_normal",
           "variant": "item_interact",
-          "result": "shellos twilight=false",
+          "result": "shellos twilight=false sea=west",
           "consumeHeldItem": false,
           "learnableMoves": [],
           "requirements": [],
